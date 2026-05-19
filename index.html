@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gestão de Recursos da Escola | MiniHacka P3 Informática</title>
+    <meta name="description" content="Um site para organizar recursos da escola, registrar demandas, acompanhar funcionamento e priorizar solicitações de manutenção ou uso." />
+    <meta name="theme-color" content="#0f766e" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body style="--primary: #0f766e; --secondary: #2563eb; --accent: #f97316;">
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Gestão de Recursos da Escola">
+        <span class="brand-mark">02</span>
+        <span>Recursos</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#recursos">Recursos</a>
+        <a href="#exemplos">Exemplos</a>
+        <a href="#previa">Prévia</a>
+        <a href="#equipe">Equipe</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <h1>Gestão de Recursos da Escola</h1>
+          <p class="tagline">Demandas, materiais e funcionamento acompanhados em um só lugar.</p>
+          <p>Um site para organizar recursos da escola, registrar demandas, acompanhar funcionamento e priorizar solicitações de manutenção ou uso.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#previa">Abrir demanda</a>
+            <a class="button button-secondary" href="#equipe">Conhecer equipe</a>
+          </div>
+          <ol class="step-list" aria-label="Fluxo principal"><li>Cadastrar demanda</li><li>Definir prioridade</li><li>Acompanhar status</li></ol>
+        </div>
+        <div class="hero-media" aria-label="Visual do projeto">
+          <img src="assets/visual.svg" alt="Prévia visual do site Gestão de Recursos da Escola" />
+        </div>
+      </section>
+
+      <section class="section" id="recursos">
+        <div class="section-heading">
+          <span>Projeto da equipe 02</span>
+          <h2>Exemplo genérico ligado à ideia da equipe.</h2>
+        </div>
+        <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-index">01</span>
+          <h3>Controle de demandas</h3>
+          <p>Pedidos são cadastrados com local, prioridade e responsável.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-index">02</span>
+          <h3>Recursos monitorados</h3>
+          <p>Laboratórios, equipamentos e salas aparecem com status de uso.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-index">03</span>
+          <h3>Funcionamento visível</h3>
+          <p>A escola acompanha o que está disponível, em manutenção ou aguardando atendimento.</p>
+        </article></div>
+      </section>
+
+      <section class="section examples-section" id="exemplos">
+        <div class="section-heading">
+          <span>Exemplos de uso</span>
+          <h2>Dados fictícios para demonstrar o funcionamento.</h2>
+        </div>
+        <div class="examples-grid">
+        <article class="example-card">
+          <h3>Projetor com falha</h3>
+          <p>Professor abre demanda para projetor da sala multimídia com prioridade média.</p>
+        </article>
+        <article class="example-card">
+          <h3>Laboratório reservado</h3>
+          <p>Uso do laboratório fica visível para evitar conflito entre turmas.</p>
+        </article>
+        <article class="example-card">
+          <h3>Materiais solicitados</h3>
+          <p>Pedido de cabos, adaptadores ou cartolinas entra em fila de análise.</p>
+        </article></div>
+      </section>
+
+      <section class="section preview-section" id="previa">
+        <div class="preview-copy">
+          <span>Prévia interativa</span>
+          <h2>Troque o cenário e veja uma simulação.</h2>
+          <p data-demo-summary>Demanda aberta para verificar imagem falhando durante as aulas.</p>
+          <div class="chip-row" aria-label="Opções da prévia">
+          <button class="chip is-active" type="button" data-scenario-title="Projetor da sala 204" data-scenario-summary="Demanda aberta para verificar imagem falhando durante as aulas." data-scenario-meta="Prioridade média" data-scenario-detail="O acompanhamento mostra responsável, prazo previsto e histórico do atendimento.">Manutenção</button>
+          <button class="chip" type="button" data-scenario-title="Laboratório 2 reservado" data-scenario-summary="Recurso aparece ocupado para aula prática de programação." data-scenario-meta="Status: em uso" data-scenario-detail="O painel evita que outro professor solicite o mesmo espaço no mesmo horário.">Uso de recurso</button>
+          <button class="chip" type="button" data-scenario-title="10 cabos de rede" data-scenario-summary="Pedido de material para prática técnica foi registrado." data-scenario-meta="Status: em análise" data-scenario-detail="A coordenação visualiza quantidade, finalidade e turma solicitante.">Solicitação</button></div>
+          <article class="demo-panel" aria-live="polite">
+            <span data-demo-meta>Prioridade média</span>
+            <strong data-demo-title>Projetor da sala 204</strong>
+            <p data-demo-detail>O acompanhamento mostra responsável, prazo previsto e histórico do atendimento.</p>
+          </article>
+          <button class="button button-primary" type="button" data-demo-action>Abrir demanda</button>
+          <p class="counter" data-counter>Interações nesta visita: 0</p>
+        </div>
+        <div class="metric-grid">
+          <article class="metric-card">
+            <span>Abertas</span>
+            <strong>12</strong>
+            <p>Demandas em andamento.</p>
+          </article>
+          <article class="metric-card">
+            <span>Disponíveis</span>
+            <strong>9</strong>
+            <p>Recursos livres hoje.</p>
+          </article>
+          <article class="metric-card">
+            <span>Manutenção</span>
+            <strong>3</strong>
+            <p>Itens com atenção.</p>
+          </article></div>
+      </section>
+
+      <section class="section team-section" id="equipe">
+        <div class="section-heading">
+          <span>Integrantes</span>
+          <h2>Funções da equipe no desenvolvimento.</h2>
+        </div>
+        <div class="team-grid">
+        <article class="member-card">
+          <span>Gerente de Ideias</span>
+          <strong>JULIO GABRIEL SEAWRIGHT DE SOUSA</strong>
+        </article>
+        <article class="member-card">
+          <span>Designer</span>
+          <strong>SAMUEL BARBERY STOCCO</strong>
+        </article>
+        <article class="member-card">
+          <span>Construtor(a) HTML</span>
+          <strong>LUCAS MACHADO MENEZES</strong>
+        </article>
+        <article class="member-card">
+          <span>Estilista CSS</span>
+          <strong>DAVID CAUÃ RODRIGUES SENA</strong>
+        </article></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>MiniHacka 2026-1 - 3º período de Informática (Integrado).</p>
+      <a href="#inicio">Voltar ao topo</a>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
